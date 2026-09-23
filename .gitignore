@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+_paper/
+*.log
+runs_ppo/
+eval_logs/
+logs/
+/scripts/
+
+/release/
+/.venv/
+.pytest_cache/

@@ -1,0 +1,22 @@
+[
+  {
+    "path": "tasks/grasp_ref_fr3_shadow.pkl",
+    "bytes": 2446,
+    "sha256": "a1aa49c8c5b469f8ae58d070f0979c0a9e8539efbce00d6fe4bc0b53ef97385b"
+  },
+  {
+    "path": "tasks/grasp_ref_inspire.pkl",
+    "bytes": 1732,
+    "sha256": "45eb367668c8b9746cda28beb5ec3defaa19113f01b3edc8953546860411901a"
+  },
+  {
+    "path": "tasks/grasp_ref_shadow.pkl",
+    "bytes": 2446,
+    "sha256": "a1aa49c8c5b469f8ae58d070f0979c0a9e8539efbce00d6fe4bc0b53ef97385b"
+  },
+  {
+    "path": "tasks/grasp_ref_wuji.pkl",
+    "bytes": 2632,
+    "sha256": "3db3640fc6a0ffae88afe56501cca2d1f597c817293bfaa69359c6c647dcd7d5"
+  }
+]

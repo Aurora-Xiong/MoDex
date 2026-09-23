@@ -1,0 +1,5 @@
+MoDex pretrained checkpoints
+Copyright 2026 the MoDex contributors.
+
+The released checkpoint files listed in configs/checkpoints.json are licensed
+under Apache-2.0. This grant does not relicense third-party code or assets.

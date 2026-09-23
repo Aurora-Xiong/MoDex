@@ -1,0 +1,34 @@
+name: "wuji_seq"
+robotAssetFile: "wuji/wuji_right.urdf"
+arm_dof_names: ['baseJX', 'baseJY', 'baseJZ', 'baseJROLL', 'baseJPITCH', 'baseJYAW']
+palm_link: "palm_link"
+fingertips_link: ["finger1_tip_link", "finger2_tip_link", "finger3_tip_link",
+    "finger4_tip_link", "finger5_tip_link"]
+
+eef_link: "palm_link"
+num_arm_dofs: 6
+palm_offset: [0, 0, 0]
+default_dof_pos: [0.5, -0.1 , 0.4, 0, 1.57, 0, 0,0,0,0, 0,0,0,0, 0,0,0,0, 0,0,0,0, 0,0,0,0]
+num_obs_dict:
+  "armdof": 6
+  "handdof": 20
+  "fulldof": 26
+  "eefpose": 7
+  "ftpos": 15
+  "palmpose": 7
+  "handposerror": 20
+  "lastact": 27
+  "objxyz": 3
+  "objpose": 7
+  "objinitpose": 7
+  "pcfeat": 64
+  "refaction": 27
+  "objpcl": 768
+numActions: 32
+seq_grasp_phase1_keywords: ["finger1", "finger2"]
+seq_grasp_phase2_keywords: ["finger3", "finger4", "finger5"]
+hardware_active_hand_dof_names: ["finger1_joint1", "finger1_joint2", "finger1_joint3", "finger1_joint4",
+    "finger2_joint1", "finger2_joint2", "finger2_joint3", "finger2_joint4",
+    "finger3_joint1", "finger3_joint2", "finger3_joint3", "finger3_joint4",
+    "finger4_joint1", "finger4_joint2", "finger4_joint3", "finger4_joint4",
+    "finger5_joint1", "finger5_joint2", "finger5_joint3", "finger5_joint4"]
