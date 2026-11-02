@@ -1,8 +1,20 @@
 # MoDex
 
+[Paper](https://arxiv.org/abs/2610.23888)
+
 Code and pretrained state-based policies for **MoDex** (CoRL 2026).
 
 The release provides 10 binary-reward policies covering Shadow, WUJI, Shadow+FR3 and Inspire+FR3.
+
+## Overview
+
+<p align="center">
+  <img src="assets/images/introduction.png" width="100%" alt="MoDex overview: proximal and separated layouts, grasping strategies, simulation results, and real-world experiments.">
+</p>
+
+**MoDex** is a data-efficient framework for multi-object dexterous grasping.
+It learns residual corrections to a reference trajectory, using single-shot
+grasping for proximal objects and sequential interactions for separated objects.
 
 ## Installation
 
@@ -115,3 +127,24 @@ refused.
 - `tools/`: environment checks and dependency preparation.
 - `licenses/`: third-party license texts.
 - `tests/`: lightweight release/configuration checks (`python -m unittest discover -s tests`).
+
+## License
+
+The code is released under the [Apache License 2.0](LICENSE).
+Pretrained checkpoints are also released under [Apache License 2.0](checkpoints/LICENSE);
+see [`checkpoints/NOTICE`](checkpoints/NOTICE) for details.
+Third-party code and assets retain their respective licenses.
+
+## Citation
+
+If you find MoDex useful in your research, please consider citing our paper:
+
+```bibtex
+@article{xiong2026modex,
+  title   = {MoDex: Towards Universal Multi-Object Dexterous Grasping},
+  author  = {Xiong, Jing and Xie, Jiale and Yuan, Haoqi and Xu, Chaoyi and Lu, Zongqing},
+  journal = {arXiv preprint arXiv:2610.23888},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2610.23888}
+}
+```
