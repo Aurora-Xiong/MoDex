@@ -1,6 +1,8 @@
 # MoDex
 
-[Paper](https://arxiv.org/abs/2610.23888)
+[![arXiv](https://img.shields.io/badge/arXiv-2610.23888-b31b1b.svg)](https://arxiv.org/abs/2610.23888)
+[![HF Paper](https://img.shields.io/badge/🤗-Paper-yellow)](https://huggingface.co/papers/2610.23888)
+[![HF Pretrained Policies](https://img.shields.io/badge/🤗-Pretrained%20Policies-yellow)](https://huggingface.co/jingxiong/MoDex)
 
 Code and pretrained state-based policies for **MoDex** (CoRL 2026).
 
